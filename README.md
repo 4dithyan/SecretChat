@@ -10,26 +10,6 @@ Welcome to **Ghost Clock**! 🕰️ This app looks and works just like a regular
 
 ---
 
-## 📥 How to Install on Your Android Device
-
-Installing the app is very easy! Just follow these step-by-step instructions:
-
-### Step 1: Download the App
-1. Go to the [Releases page](../../releases) of this GitHub repository.
-2. Under the latest version, download the file ending in `.apk` (for example, `app-release.apk`) straight to your Android phone.
-
-### Step 2: Allow "Unknown Sources"
-Since you are not downloading this from the Google Play Store, your phone will ask for permission to install it.
-1. Tap on the downloaded `.apk` file to open it.
-2. A security prompt will appear. Tap **Settings**.
-3. Turn on the switch that says **"Allow from this source"** (or "Install unknown apps").
-4. Go back and tap **Install**.
-
-### Step 3: Open the App
-Once installed, open the app. You'll see a completely normal-looking alarm clock! Keep reading to learn how to unlock the hidden chat.
-
----
-
 ## 🔒 How to Use the Secret Chat
 
 To connect with your partner and start chatting privately, follow these steps. **You only need to do this setup once.**
@@ -68,3 +48,12 @@ Yes. No one can access the chat unless they know the secret time trick AND alrea
 ---
 
 *(Note for Developers: For setup build instructions, Firebase integration, and technical details, please see the `SETUP.md` file.)*
+
+---
+
+### Author / Contact
+👤 **Adithyan**
+- 📧 Email: [mailforadithyan@gmail.com](mailto:mailforadithyan@gmail.com)
+- 🌐 Portfolio: [https://adithyan-portfolio.pages.dev/](https://adithyan-portfolio.pages.dev/)
+
+Made with ❤️ by Adithyan
