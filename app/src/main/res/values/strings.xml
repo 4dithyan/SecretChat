@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Clock</string>
+
+    <!-- Alarm UI -->
+    <string name="alarms">Alarms</string>
+    <string name="add_alarm">Add Alarm</string>
+    <string name="edit_alarm">Edit Alarm</string>
+    <string name="alarm_label_hint">Label (optional)</string>
+    <string name="repeat">Repeat</string>
+    <string name="save">SAVE</string>
+    <string name="delete">DELETE</string>
+    <string name="cancel">CANCEL</string>
+    <string name="dismiss">DISMISS</string>
+    <string name="snooze">SNOOZE</string>
+    <string name="alarm_ringing">Alarm</string>
+    <string name="no_alarms">No alarms</string>
+    <string name="tap_add_alarm">Tap + to add an alarm</string>
+
+    <!-- Notifications (disguised) -->
+    <string name="notif_channel_name">Alarm Reminders</string>
+    <string name="notif_channel_desc">Notifications for scheduled alarms and reminders</string>
+
+    <!-- Chat Setup -->
+    <string name="your_secret_key">YOUR SECRET KEY</string>
+    <string name="partner_key_hint">Partner\'s secret key</string>
+    <string name="connect">CONNECT</string>
+    <string name="copy">COPY</string>
+
+    <!-- Errors -->
+    <string name="error_empty_key">Key cannot be empty</string>
+    <string name="error_connection">Connection failed. Verify the key and try again.</string>
+    <string name="error_voice_too_long">Voice message too long (max 45 seconds)</string>
+    <string name="key_copied">Copied to clipboard</string>
+</resources>

@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@color/background"
+    android:padding="32dp">
+
+    <!-- Date -->
+    <TextView
+        android:id="@+id/tv_ring_date"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Mon, Jan 1"
+        android:textColor="@color/on_surface_variant"
+        android:textSize="16sp"
+        android:letterSpacing="0.08"
+        android:layout_marginBottom="8dp"/>
+
+    <!-- Large time display -->
+    <TextView
+        android:id="@+id/tv_ring_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="08:00"
+        android:textColor="@color/on_surface"
+        android:textSize="80sp"
+        android:fontFamily="sans-serif-thin"
+        android:letterSpacing="-0.03"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Alarm label -->
+    <TextView
+        android:id="@+id/tv_ring_label"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Alarm"
+        android:textColor="@color/accent_primary"
+        android:textSize="22sp"
+        android:fontFamily="sans-serif-medium"
+        android:letterSpacing="0.05"
+        android:layout_marginBottom="64dp"/>
+
+    <!-- Snooze button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_snooze"
+        style="@style/Widget.Material3.Button.OutlinedButton"
+        android:layout_width="260dp"
+        android:layout_height="56dp"
+        android:text="Snooze 10 min"
+        android:textSize="15sp"
+        app:strokeColor="@color/on_surface_variant"
+        android:textColor="@color/on_surface"
+        android:layout_marginBottom="16dp"/>
+
+    <!-- Dismiss button -->
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btn_dismiss"
+        style="@style/Widget.Material3.Button"
+        android:layout_width="260dp"
+        android:layout_height="56dp"
+        android:text="Dismiss"
+        android:textSize="15sp"
+        app:backgroundTint="@color/accent_primary"
+        android:textColor="@color/colorOnPrimary"/>
+
+</LinearLayout>

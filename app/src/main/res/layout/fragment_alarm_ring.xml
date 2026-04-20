@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center_horizontal"
+    android:background="@color/background"
+    android:padding="32dp">
+
+    <!-- Spacer top -->
+    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+    <!-- Alarm bell icon (animated in code) -->
+    <ImageView
+        android:id="@+id/iv_bell"
+        android:layout_width="96dp"
+        android:layout_height="96dp"
+        android:src="@drawable/ic_alarm_ring"
+        android:contentDescription="Ringing alarm"
+        android:layout_marginBottom="24dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/alarm_ringing"
+        android:textColor="@color/on_surface_variant"
+        android:textSize="18sp"
+        android:fontFamily="sans-serif"
+        android:layout_marginBottom="4dp" />
+
+    <!-- Live time -->
+    <TextView
+        android:id="@+id/tv_ring_time"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="7:00"
+        android:textSize="@dimen/alarm_time_ring"
+        android:textColor="@color/on_surface"
+        android:fontFamily="sans-serif-thin" />
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:layout_marginTop="4dp"
+        android:layout_marginBottom="12dp">
+
+        <TextView
+            android:id="@+id/tv_ring_am_pm"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="AM"
+            android:textSize="22sp"
+            android:textColor="@color/on_surface_variant"
+            android:layout_marginEnd="12dp" />
+
+        <TextView
+            android:id="@+id/tv_ring_date"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Monday, January 1"
+            android:textSize="15sp"
+            android:textColor="@color/on_surface_variant" />
+
+    </LinearLayout>
+
+    <!-- Spacer middle -->
+    <View android:layout_width="0dp" android:layout_height="0dp" android:layout_weight="1" />
+
+    <!-- Action buttons -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center"
+        android:layout_marginBottom="24dp">
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_snooze"
+            style="@style/Widget.Material3.Button.OutlinedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="SNOOZE"
+            android:textColor="@color/on_surface"
+            android:layout_marginEnd="20dp"
+            app:strokeColor="@color/surface_variant" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btn_dismiss"
+            style="@style/Widget.Material3.Button.UnelevatedButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DISMISS"
+            app:backgroundTint="@color/accent_primary"
+            android:textColor="@color/colorOnPrimary" />
+
+    </LinearLayout>
+
+</LinearLayout>

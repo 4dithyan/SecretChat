@@ -1,0 +1,60 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+
+    <!-- Clock face ring -->
+    <path
+        android:pathData="M20,54 a34,34 0 1 0 68,0 a34,34 0 1 0 -68,0"
+        android:fillColor="#00000000"
+        android:strokeColor="#E8E8ED"
+        android:strokeWidth="2.2"/>
+
+    <!-- Major tick – 12 o'clock -->
+    <path android:pathData="M54,21L54,28" android:strokeColor="#E8E8ED" android:strokeWidth="3" android:strokeLineCap="round"/>
+    <!-- Major tick – 3 o'clock -->
+    <path android:pathData="M87,54L80,54" android:strokeColor="#E8E8ED" android:strokeWidth="3" android:strokeLineCap="round"/>
+    <!-- Major tick – 6 o'clock -->
+    <path android:pathData="M54,87L54,80" android:strokeColor="#E8E8ED" android:strokeWidth="3" android:strokeLineCap="round"/>
+    <!-- Major tick – 9 o'clock -->
+    <path android:pathData="M21,54L28,54" android:strokeColor="#E8E8ED" android:strokeWidth="3" android:strokeLineCap="round"/>
+
+    <!-- Minor ticks (1,2,4,5,7,8,10,11 o'clock) – short ticks at r=34 -->
+    <!-- 1 o'clock  30°:  sin30=0.5  cos30=0.866 → (71,24.54) inward to (68.5,27) -->
+    <path android:pathData="M71,24.54L68.5,27" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+    <!-- 2 o'clock  60°:  sin60=0.866  cos60=0.5  → (83.44,37) inward (81.3,39.5) -->
+    <path android:pathData="M83.44,37L81.3,39.5" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+    <!-- 4 o'clock 120°:  sin120=0.866 cos120=-0.5 → (83.44,71) inward (81.3,68.5) -->
+    <path android:pathData="M83.44,71L81.3,68.5" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+    <!-- 5 o'clock 150°:  sin150=0.5  cos150=-0.866 → (71,83.44) inward (68.5,81) -->
+    <path android:pathData="M71,83.44L68.5,81" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+    <!-- 7 o'clock 210°:  sin210=-0.5 cos210=-0.866 → (37,83.44) inward (39.5,81) -->
+    <path android:pathData="M37,83.44L39.5,81" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+    <!-- 8 o'clock 240°:  sin240=-0.866 cos240=-0.5 → (24.56,71) inward (26.7,68.5) -->
+    <path android:pathData="M24.56,71L26.7,68.5" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+    <!-- 10 o'clock 300°: sin300=-0.866 cos300=0.5  → (24.56,37) inward (26.7,39.5) -->
+    <path android:pathData="M24.56,37L26.7,39.5" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+    <!-- 11 o'clock 330°: sin330=-0.5  cos330=0.866 → (37,24.56) inward (39.5,27) -->
+    <path android:pathData="M37,24.56L39.5,27" android:strokeColor="#8E8E98" android:strokeWidth="1.8" android:strokeLineCap="round"/>
+
+    <!-- Hour hand at 10:10 → 305° — tip: (40.1, 44.3) -->
+    <path
+        android:pathData="M54,54L40.1,44.3"
+        android:strokeColor="#E8E8ED"
+        android:strokeWidth="4"
+        android:strokeLineCap="round"/>
+
+    <!-- Minute hand at :10 → 60° — tip: (75.5, 41) -->
+    <path
+        android:pathData="M54,54L75.5,41"
+        android:strokeColor="#4FC3F7"
+        android:strokeWidth="2.8"
+        android:strokeLineCap="round"/>
+
+    <!-- Center dot -->
+    <path
+        android:pathData="M50.5,54 a3.5,3.5 0 1 0 7,0 a3.5,3.5 0 1 0 -7,0"
+        android:fillColor="#4FC3F7"/>
+
+</vector>

@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_main"
+    app:startDestination="@id/alarmListFragment">
+
+    <!-- ===================== ALARM LAYER (Public) ===================== -->
+
+    <fragment
+        android:id="@+id/alarmListFragment"
+        android:name="com.ghostclock.app.alarm.AlarmListFragment"
+        android:label="Alarm"
+        tools:layout="@layout/fragment_alarm_list">
+
+        <action
+            android:id="@+id/action_alarmList_to_addEdit"
+            app:destination="@id/addEditAlarmFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/slide_out_down" />
+
+        <action
+            android:id="@+id/action_alarmList_to_ring"
+            app:destination="@id/alarmRingFragment"
+            app:enterAnim="@anim/fade_in"
+            app:exitAnim="@anim/fade_out"
+            app:popEnterAnim="@anim/fade_in"
+            app:popExitAnim="@anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEditAlarmFragment"
+        android:name="com.ghostclock.app.alarm.AddEditAlarmFragment"
+        android:label="Add Alarm"
+        tools:layout="@layout/fragment_add_edit_alarm">
+
+        <!--
+            SECRET DOOR 1 – first-time: goes to pairing screen.
+            Transition is identical to normal alarm navigation → undetectable.
+        -->
+        <action
+            android:id="@+id/action_addEdit_to_chatSetup"
+            app:destination="@id/chatSetupFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popUpTo="@id/alarmListFragment"
+            app:popUpToInclusive="false" />
+
+        <!--
+            SECRET DOOR 2 – already paired: goes directly to chat.
+        -->
+        <action
+            android:id="@+id/action_addEdit_to_chat"
+            app:destination="@id/chatFragment"
+            app:enterAnim="@anim/slide_in_up"
+            app:exitAnim="@anim/fade_out"
+            app:popUpTo="@id/alarmListFragment"
+            app:popUpToInclusive="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/alarmRingFragment"
+        android:name="com.ghostclock.app.alarm.AlarmRingFragment"
+        android:label=""
+        tools:layout="@layout/fragment_alarm_ring" />
+
+    <!-- ===================== CHAT LAYER (Hidden) ===================== -->
+    <!-- No visible navigation entry points anywhere in the alarm UI -->
+
+    <fragment
+        android:id="@+id/chatSetupFragment"
+        android:name="com.ghostclock.app.chat.ChatSetupFragment"
+        android:label=""
+        tools:layout="@layout/fragment_chat_setup">
+
+        <action
+            android:id="@+id/action_chatSetup_to_chat"
+            app:destination="@id/chatFragment"
+            app:enterAnim="@anim/slide_in_right"
+            app:exitAnim="@anim/fade_out"
+            app:popUpTo="@id/chatSetupFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chatFragment"
+        android:name="com.ghostclock.app.chat.ChatFragment"
+        android:label=""
+        tools:layout="@layout/fragment_chat" />
+
+</navigation>

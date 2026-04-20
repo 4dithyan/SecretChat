@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:gravity="start"
+    android:paddingTop="2dp"
+    android:paddingBottom="6dp"
+    android:paddingStart="10dp"
+    android:paddingEnd="64dp">
+
+    <LinearLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:background="@drawable/bg_bubble_received"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="12dp"
+        android:paddingEnd="14dp"
+        android:paddingTop="10dp"
+        android:paddingBottom="10dp">
+
+        <!-- Mic icon -->
+        <ImageView
+            android:id="@+id/iv_rec_mic"
+            android:layout_width="16dp"
+            android:layout_height="16dp"
+            android:src="@drawable/ic_mic"
+            android:contentDescription="@null"
+            android:layout_marginEnd="8dp" />
+
+        <!-- 5 animated waveform bars -->
+        <View android:id="@+id/rec_bar1"
+            android:layout_width="3dp" android:layout_height="16dp"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_wave_bar"/>
+        <View android:id="@+id/rec_bar2"
+            android:layout_width="3dp" android:layout_height="22dp"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_wave_bar"/>
+        <View android:id="@+id/rec_bar3"
+            android:layout_width="3dp" android:layout_height="10dp"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_wave_bar"/>
+        <View android:id="@+id/rec_bar4"
+            android:layout_width="3dp" android:layout_height="20dp"
+            android:layout_marginEnd="3dp"
+            android:background="@drawable/bg_wave_bar"/>
+        <View android:id="@+id/rec_bar5"
+            android:layout_width="3dp" android:layout_height="12dp"
+            android:layout_marginStart="0dp"
+            android:background="@drawable/bg_wave_bar"/>
+
+        <!-- "recording..." label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="  recording…"
+            android:textColor="@color/on_surface_variant"
+            android:textSize="12sp"
+            android:fontFamily="sans-serif"/>
+
+    </LinearLayout>
+
+</LinearLayout>

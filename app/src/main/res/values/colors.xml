@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Base -->
+    <color name="background">#0D0D0F</color>
+    <color name="surface">#1A1A1F</color>
+    <color name="surface_variant">#252529</color>
+    <color name="on_surface">#E8E8ED</color>
+    <color name="on_surface_variant">#8E8E98</color>
+
+    <!-- Accent – Clock Blue -->
+    <color name="accent_primary">#4FC3F7</color>
+    <color name="accent_secondary">#29B6F6</color>
+    <color name="accent_dim">#1A3A4F</color>
+
+    <!-- Chat Bubble Colors -->
+    <color name="bubble_sent">#1E3A5F</color>
+    <color name="bubble_received">#252529</color>
+    <color name="bubble_sent_text">#E8F4FD</color>
+    <color name="bubble_received_text">#E8E8ED</color>
+    <color name="timestamp_color">#6B6B75</color>
+    <color name="status_seen">#4FC3F7</color>
+
+    <!-- Material3 Theme Bindings -->
+    <color name="colorPrimary">#4FC3F7</color>
+    <color name="colorPrimaryVariant">#0288D1</color>
+    <color name="colorOnPrimary">#0D0D0F</color>
+    <color name="colorSecondary">#B0BEC5</color>
+    <color name="colorOnSecondary">#0D0D0F</color>
+    <color name="colorSurface">#1A1A1F</color>
+    <color name="colorOnSurface">#E8E8ED</color>
+    <color name="colorBackground">#0D0D0F</color>
+    <color name="colorError">#CF6679</color>
+    <color name="colorOnError">#0D0D0F</color>
+
+    <!-- UI Elements -->
+    <color name="switch_track">#1A3A4F</color>
+    <color name="divider">#2A2A30</color>
+    <color name="statusBar">#0D0D0F</color>
+    <color name="icon_tint">#8E8E98</color>
+    <color name="recording_red">#FF4444</color>
+</resources>

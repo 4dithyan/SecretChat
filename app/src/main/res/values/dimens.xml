@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">16dp</dimen>
+    <dimen name="fab_margin">24dp</dimen>
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="bubble_corner_radius">18dp</dimen>
+    <dimen name="alarm_time_large">72sp</dimen>
+    <dimen name="alarm_time_ring">80sp</dimen>
+    <dimen name="chat_input_height">56dp</dimen>
+    <dimen name="bubble_max_width">280dp</dimen>
+</resources>
